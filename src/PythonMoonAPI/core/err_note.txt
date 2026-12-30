@@ -1,0 +1,1 @@
+catatan: modul errors utama ada di errors.py (file ini hanya resource contoh untuk CORE-10)
